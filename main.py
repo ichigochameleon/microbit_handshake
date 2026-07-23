@@ -2,6 +2,8 @@ import random
 import microbit as mb
 import radio
 
+#昔のコードのため完全版不明。これは途中までのやつ
+
 #AI_assisted start
 
 def generate_prime():
